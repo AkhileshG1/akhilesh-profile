@@ -1,5 +1,10 @@
 // Lightweight typing effect
-const titles = ['Software Engineer', 'Backend Java Developer', 'Full-Stack Developer', 'AI Engineer'];
+const titles = [
+  'Backend Software Engineer',
+  'Software Engineer',
+  'Full-Stack Software Engineer',
+  'AI Engineer'
+];
 let titleIndex = 0;
 let charIndex = 0;
 let deleting = false;
