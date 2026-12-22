@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://akhileshg1.github.io/akhilesh-profile/sitemap.xml
